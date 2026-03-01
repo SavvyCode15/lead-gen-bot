@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+google-generativeai
+googlemaps
+gspread
+google-auth
+python-dotenv
